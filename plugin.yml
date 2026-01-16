@@ -1,0 +1,12 @@
+---
+id: md-fixup
+title: md-fixup Markdown Fixer
+author: Brett Terpstra
+description: Runs md-fixup with custom replacements file from plugin support directory
+homepage: https://github.com/ttscoff/md-fixup
+phase: pre_parse
+priority: 50
+handler:
+  command: "${APEX_PLUGIN_DIR}/md-fixup.sh"
+timeout_ms: 5000
+---
